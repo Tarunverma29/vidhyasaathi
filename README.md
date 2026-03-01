@@ -137,3 +137,4 @@ Make sure **both** servers are running:
   - Check backend is running on `http://localhost:8000`.
   - If backend runs on a different host/port, set `NEXT_PUBLIC_API_BASE_URL` accordingly.
 
+"# vidhyasaathi" 
